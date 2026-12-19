@@ -1,7 +1,7 @@
 # Multi-Scale Ulcer Localization and Detection Under Specular Reflections
 
 **Roll Number:** FA23BAI034
-**Name:** _[write your name here]_
+
 **Course / Task:** Computer Vision — Final Lab Assessment (Object Detection)
 **Comparison:** Classical Sliding-Window ML (HOG + LBP + Color + SVM) vs. Deep CNN (YOLOv8s) vs. Vision Transformer (RT-DETR-L)
 
